@@ -1,16 +1,5 @@
 'use strict';
 
-/**
- * Mock REST API for the APP-02 "Ride Request and Driver Trip" prototype.
- * Fictional data only. No real payments, no GPS.
- *
- * Design notes
- *  - The server is the source of truth. The app never decides on its own whether an action is allowed.
- *  - POST /trips is idempotent per (passenger, clientRequestId).
- *  - State is written to data/db.json after every change, so a server restart keeps it.
- *  - /admin/* endpoints exist only to make the demo and the failure cases reproducible.
- */
-
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
