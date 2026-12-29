@@ -1,0 +1,15 @@
+{
+  "users": [
+    { "id": "u_p1", "username": "passenger1", "password": "Passw0rd!", "role": "passenger", "name": "Nimali Perera" },
+    { "id": "u_p2", "username": "passenger2", "password": "Passw0rd!", "role": "passenger", "name": "Kasun Silva" },
+    { "id": "u_d1", "username": "driver1", "password": "Passw0rd!", "role": "driver", "name": "Driver Ruwan", "available": true },
+    { "id": "u_d2", "username": "driver2", "password": "Passw0rd!", "role": "driver", "name": "Driver Saman", "available": false },
+    { "id": "u_disp", "username": "dispatcher1", "password": "Passw0rd!", "role": "dispatcher", "name": "Mock Dispatcher" }
+  ],
+  "trips": [],
+  "assignments": [],
+  "statusEvents": [],
+  "requestIndex": {},
+  "counters": { "trip": 0 },
+  "faults": { "timeoutAfterCommit": 0, "delayMs": 15000 }
+}

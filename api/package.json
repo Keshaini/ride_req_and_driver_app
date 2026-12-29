@@ -1,0 +1,19 @@
+{
+  "name": "ride-request-mock-api",
+  "version": "1.0.0",
+  "description": "Mock REST API for the APP-02 Ride Request and Driver Trip prototype (fictional data only)",
+  "main": "server.js",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "reset": "node scripts/reset.js",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
