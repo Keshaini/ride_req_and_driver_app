@@ -10,7 +10,7 @@
   "scripts": {
     "start": "node server.js",
     "reset": "node scripts/reset.js",
-    "test": "node --test test/"
+    "test": "node --test"
   },
   "dependencies": {
     "express": "^5.1.0",
