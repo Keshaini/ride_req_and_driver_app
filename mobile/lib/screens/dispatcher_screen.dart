@@ -54,7 +54,7 @@ class _DispatcherScreenState extends State<DispatcherScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Dispatcher (demo)'),
+        title: const Text('Dispatcher'),
         actions: [
           IconButton(
             tooltip: 'Refresh',
