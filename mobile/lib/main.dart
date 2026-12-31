@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'core/api_client.dart';
+import 'core/app_theme.dart';
 import 'screens/dispatcher_screen.dart';
 import 'screens/driver_trips_screen.dart';
 import 'screens/login_screen.dart';
@@ -56,10 +57,7 @@ class RideApp extends StatelessWidget {
       title: 'Ride Request',
       navigatorKey: appNavigatorKey,
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF1B6EF3)),
-        useMaterial3: true,
-      ),
+      theme: buildAppTheme(),
       home: const AuthGate(),
     );
   }
