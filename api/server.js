@@ -65,6 +65,19 @@ function createApp(options = {}) {
   const app = express();
   app.use(express.json());
 
+  // DEV ONLY: lets the Flutter web build (Chrome) call this API during development.
+  // The Android app does not need it.
+  app.use((req, res, next) => {
+    res.set({
+      'Access-Control-Allow-Origin': '*',
+      'Access-Control-Allow-Headers': 'Content-Type, Authorization',
+      'Access-Control-Allow-Methods': 'GET, POST, PATCH, OPTIONS',
+      'Access-Control-Expose-Headers': 'Idempotent-Replayed',
+    });
+    if (req.method === 'OPTIONS') return res.sendStatus(204);
+    return next();
+  });
+
   // ---- helpers ------------------------------------------------------------
   const now = () => new Date().toISOString();
   const findTrip = (id) => store.db.trips.find((t) => t.id === id);
