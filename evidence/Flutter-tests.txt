@@ -1,0 +1,16 @@
+﻿00:00 +0: loading E:/Neirah Job/Task 01/ride_req_and_driver_app/mobile/test/active_trip_test.dart
+00:00 +0: E:/Neirah Job/Task 01/ride_req_and_driver_app/mobile/test/active_trip_test.dart: after a restart the active trip comes from the server
+00:00 +1: E:/Neirah Job/Task 01/ride_req_and_driver_app/mobile/test/active_trip_test.dart: no active trip gives null
+00:00 +2: E:/Neirah Job/Task 01/ride_req_and_driver_app/mobile/test/active_trip_test.dart: history asks the server for completed and cancelled trips
+00:00 +3: E:/Neirah Job/Task 01/ride_req_and_driver_app/mobile/test/trip_flow_test.dart: cancel after IN_PROGRESS is refused and the real status is shown
+00:00 +4: E:/Neirah Job/Task 01/ride_req_and_driver_app/mobile/test/trip_flow_test.dart: refresh takes the newer status and ignores an older late answer
+00:00 +5: E:/Neirah Job/Task 01/ride_req_and_driver_app/mobile/test/trip_flow_test.dart: a failed refresh keeps the last known trip and reports the problem
+00:00 +6: E:/Neirah Job/Task 01/ride_req_and_driver_app/mobile/test/trip_flow_test.dart: a driver action the server rejects shows the message and reloads
+00:00 +7: E:/Neirah Job/Task 01/ride_req_and_driver_app/mobile/test/trip_flow_test.dart: a driver can start a trip: the list shows the new status
+00:00 +8: E:/Neirah Job/Task 01/ride_req_and_driver_app/mobile/test/widget_test.dart: fare rule: a 5 km trip costs 200 units
+00:00 +9: E:/Neirah Job/Task 01/ride_req_and_driver_app/mobile/test/widget_test.dart: Trip.fromJson reads the status and the driver
+00:00 +10: E:/Neirah Job/Task 01/ride_req_and_driver_app/mobile/test/widget_test.dart: double tap on confirm sends only one request
+00:00 +11: E:/Neirah Job/Task 01/ride_req_and_driver_app/mobile/test/widget_test.dart: lost response: retry uses the same request ID and creates one trip
+00:00 +12: E:/Neirah Job/Task 01/ride_req_and_driver_app/mobile/test/widget_test.dart: pending request survives an app restart
+00:00 +13: E:/Neirah Job/Task 01/ride_req_and_driver_app/mobile/test/widget_test.dart: a clear refusal (400) clears the saved request
+00:00 +14: All tests passed!

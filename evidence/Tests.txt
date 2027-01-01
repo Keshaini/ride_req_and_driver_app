@@ -1,0 +1,19 @@
+✔ T01 fare: a fixed 5 km trip costs 200 units and starts as REQUESTED (139.7994ms)
+✔ T02 validation: empty pickup and bad distance are rejected with field errors (52.9118ms)
+✔ T03 AC1 double tap: the same request ID twice creates exactly one trip (104.0537ms)
+✔ T04 AC1 lost response: server commits, client times out, retry with the same ID gives one trip (296.7191ms)
+✔ T05 idempotency mismatch: reusing a request ID with different details is rejected (50.4528ms)
+✔ T06 AC2 driver cannot change an unassigned trip (37.9248ms)
+✔ T07 AC2 a different driver cannot start another driver's trip (47.1233ms)
+✔ T08 AC2 passenger cannot perform driver-only transitions (38.3637ms)
+✔ T09 normal flow: request, assign, start, complete, then it moves to history (55.0571ms)
+✔ T10 AC4 cancellation is blocked after IN_PROGRESS and the status stays unchanged (37.8387ms)
+✔ T11 cancellation works before the driver starts (47.6116ms)
+✔ T12 AC3 (server side) active trip survives a server restart (60.9945ms)
+✔ T13 no driver available: the trip stays REQUESTED and shows a clear note (44.1445ms)
+✔ T14 privacy: a passenger cannot view another passenger's trip (34.1759ms)
+✔ T15 stale version: an action with an old version is refused and returns the latest trip (35.0986ms)
+✔ T16 sign-in: wrong password and missing token are rejected (14.7162ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
