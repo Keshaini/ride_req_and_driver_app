@@ -8,30 +8,17 @@ import '../services/local_store.dart';
 import '../services/trip_service.dart';
 
 enum BookingPhase {
-  /// Nothing in progress.
   idle,
 
-  /// The request has been sent and we are waiting.
   sending,
 
-  /// No answer (timeout or lost connection). The server may have created the trip.
-  /// The request ID is kept, so a retry is safe.
   unknown,
 
-  /// The server clearly refused the request (for example invalid input).
   failed,
 
-  /// The server created the trip.
   confirmed,
 }
 
-/// Handles "confirm booking" safely.
-///
-/// Rules:
-///  1. A client request ID is created once and saved on the phone BEFORE sending.
-///  2. Taps are ignored while a request is in flight (no duplicate bookings).
-///  3. If the outcome is unknown, the saved ID is kept and the retry uses it again.
-///  4. The saved request is removed only when the outcome is known.
 class BookingState extends ChangeNotifier {
   BookingState(this._trips, this._store);
 
@@ -53,8 +40,6 @@ class BookingState extends ChangeNotifier {
   Trip? get confirmedTrip => _confirmedTrip;
   AppError? get error => _error;
 
-  /// Called after sign in. Loads a request that was left unconfirmed, for
-  /// example after the app was closed while waiting for the server.
   void loadPendingFor(String userId) {
     _userId = userId;
     _pending = _store.loadPending(userId);
@@ -135,7 +120,6 @@ class BookingState extends ChangeNotifier {
     notifyListeners();
   }
 
-  /// The passenger gives up on an unconfirmed request.
   Future<void> discardPending() async {
     final userId = _userId;
     if (_inFlight || userId == null) return;
@@ -146,7 +130,6 @@ class BookingState extends ChangeNotifier {
     notifyListeners();
   }
 
-  /// Clears an old failure message before a new booking attempt.
   void clearFailure() {
     if (_phase == BookingPhase.failed) {
       _phase = BookingPhase.idle;
@@ -155,7 +138,6 @@ class BookingState extends ChangeNotifier {
     }
   }
 
-  /// Called after the confirmed trip has been shown.
   void acknowledgeConfirmed() {
     _confirmedTrip = null;
     _phase = BookingPhase.idle;

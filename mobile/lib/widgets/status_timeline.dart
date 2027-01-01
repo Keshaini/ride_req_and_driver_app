@@ -4,7 +4,6 @@ import '../core/format.dart';
 import '../models/status_event.dart';
 import '../models/trip_status.dart';
 
-/// The list of status changes, oldest first.
 class StatusTimeline extends StatelessWidget {
   const StatusTimeline({super.key, required this.events});
 

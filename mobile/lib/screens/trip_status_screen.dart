@@ -10,9 +10,7 @@ import '../widgets/error_banner.dart';
 import '../widgets/status_chip.dart';
 import '../widgets/status_timeline.dart';
 
-/// Passenger: follows one trip. Updates itself every few seconds, shows the
-/// timeline, the assigned driver or a "no driver" message, and allows cancel
-/// only before the driver starts. The server makes the final decision.
+/// Passenger: follows one trip. Updates itself every few seconds, shows the timeline, the assigned driver or a "no driver" message and allows cancel only before the driver starts. The server makes the final decision.
 class TripStatusScreen extends StatefulWidget {
   const TripStatusScreen({super.key, required this.trip});
 

@@ -42,8 +42,6 @@ class TripService {
     return list.map((e) => Trip.fromJson(e as Map<String, dynamic>)).toList();
   }
 
-  /// PATCH /trips/{id}/status. The server decides whether it is allowed.
-  /// When the server refuses, the error carries the real trip so the screen can refresh.
   Future<Trip> updateStatus(
     String id,
     TripStatus status, {

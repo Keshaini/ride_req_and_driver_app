@@ -17,8 +17,6 @@ class TripSection {
   final String emptyText;
 }
 
-/// Shared body for the driver and dispatcher screens: sections of trips,
-/// pull to refresh, and clear messages when the server refuses an action.
 class TripListBody extends StatelessWidget {
   const TripListBody({
     super.key,

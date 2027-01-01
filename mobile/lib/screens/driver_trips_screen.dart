@@ -9,8 +9,7 @@ import '../state/trip_list_state.dart';
 import '../widgets/trip_list_body.dart';
 
 /// Driver: sees only trips assigned to them and can start or complete them.
-/// The buttons are a convenience. The server checks the assignment and the
-/// allowed change every time, and the screen shows its answer.
+/// The buttons are a convenience. The server checks the assignment and allowed to change every time and the screen shows its answer.
 class DriverTripsScreen extends StatefulWidget {
   const DriverTripsScreen({super.key});
 

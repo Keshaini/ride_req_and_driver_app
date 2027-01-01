@@ -43,4 +43,4 @@ Record the phone (or emulator) and the computer screen together. Speak slowly an
 
 ## Finish
 
-Say which device you tested on, and mention any known limitation.
+Say which device you tested on and mention any known limitation.

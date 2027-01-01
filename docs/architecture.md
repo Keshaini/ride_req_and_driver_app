@@ -8,15 +8,15 @@
 | `models/` | `Trip`, `TripStatus`, `StatusEvent`, `AppUser`, `TripDraft`, `PendingRequest` |
 | `services/` | `AuthService`, `TripService` (one method per endpoint), `LocalStore` (on-device storage) |
 | `state/` | `AuthState`, `BookingState`, `TripTracker`, `TripListState` |
-| `screens/` | Login, request, review, trip status, history, driver, dispatcher demo |
+| `screens/` | Login, request, review, trip status, history, driver, dispatcher |
 | `widgets/` | Status chip, timeline, trip card, trip list, error banner |
 
 State management is `provider` with `ChangeNotifier`. Each state class has one job:
 
-- `AuthState`: who is signed in, and restoring the session after a restart.
+- `AuthState`: who is signed in and restoring the session after a restart.
 - `BookingState`: the safe confirm and retry logic and the saved pending request.
 - `TripTracker`: follows one trip for the passenger, polls it and sends cancel.
-- `TripListState`: a self-refreshing list used by the driver, dispatcher and history screens, and the runner for actions on one trip.
+- `TripListState`: a self-refreshing list used by the driver, dispatcher and history screens and the runner for actions on one trip.
 
 ## Mock API (`api/`)
 

@@ -11,7 +11,7 @@ Authenticated endpoints need the header `Authorization: Bearer <token>` (token f
 `REQUESTED` or `ASSIGNED` -> `CANCELLED` (passenger only, before the driver starts)
 
 | Change | Who | Allowed from |
-|---|---|---|
+|--------|-----|--------------|
 | Assign (dispatcher) | dispatcher | REQUESTED |
 | IN_PROGRESS | the assigned driver only | ASSIGNED |
 | COMPLETED | the assigned driver only | IN_PROGRESS |
@@ -22,7 +22,7 @@ Fare rule (fictional): `100 + 20 x distanceKm` (5 km = 200 units).
 ## Endpoints
 
 | Method and path | Role | Purpose |
-|---|---|---|
+|-----------------|------|---------|
 | `POST /auth/login` | any | Body `{username, password}`. Returns `{token, user}` |
 | `POST /trips` | passenger | Create a trip. Idempotent on `clientRequestId` |
 | `GET /trips/{id}` | owner, assigned driver, dispatcher | One trip with timeline |
@@ -87,7 +87,7 @@ Request:
 `trip` is included on conflict errors so the app can refresh the real status.
 
 | HTTP | Code | Meaning |
-|---|---|---|
+|------|------|---------|
 | 400 | `VALIDATION_ERROR` | Bad or empty input |
 | 400 | `INVALID_STATUS`, `STATUS_NOT_SETTABLE`, `INVALID_JSON` | Bad request |
 | 401 | `UNAUTHENTICATED`, `INVALID_CREDENTIALS` | Not signed in or wrong credentials |
@@ -104,7 +104,7 @@ Request:
 ## Fixture users (all passwords: `Passw0rd!`)
 
 | Username | Role | Notes |
-|---|---|---|
+|----------|------|-------|
 | `passenger1` | passenger | Nimali Perera |
 | `passenger2` | passenger | Kasun Silva |
 | `driver1` | driver | available |

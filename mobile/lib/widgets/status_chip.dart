@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 
 import '../models/trip_status.dart';
 
-/// Status shown with text AND an icon, so it does not rely on colour alone.
 class StatusChip extends StatelessWidget {
   const StatusChip({super.key, required this.status});
 

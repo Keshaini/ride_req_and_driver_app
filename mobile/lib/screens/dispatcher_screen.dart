@@ -9,8 +9,7 @@ import '../state/trip_list_state.dart';
 import '../widgets/trip_list_body.dart';
 
 /// DEMO ONLY: the mock dispatcher. It lets you assign a driver inside the app
-/// (sign in as dispatcher1). If no driver is available, the trip stays
-/// "Requested" and the passenger sees a clear message.
+/// (sign in as dispatcher1). If no driver is available, the trip stays "Requested" and the passenger sees a clear message.
 class DispatcherScreen extends StatefulWidget {
   const DispatcherScreen({super.key});
 

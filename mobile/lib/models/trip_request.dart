@@ -23,9 +23,6 @@ class TripDraft {
       };
 }
 
-/// A booking request that has been sent but whose result is not known yet.
-/// It is saved on the phone so a retry always uses the SAME request ID and
-/// the SAME details. That is what makes retrying safe.
 class PendingRequest {
   const PendingRequest({
     required this.clientRequestId,

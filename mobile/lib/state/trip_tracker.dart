@@ -7,8 +7,6 @@ import '../models/trip.dart';
 import '../models/trip_status.dart';
 import '../services/trip_service.dart';
 
-/// Follows ONE trip for the passenger: polls the server for updates and
-/// sends the cancel request. The server's answer always wins.
 class TripTracker extends ChangeNotifier {
   TripTracker(this._service, Trip initial) : _trip = initial;
 
@@ -24,10 +22,9 @@ class TripTracker extends ChangeNotifier {
 
   Trip get trip => _trip;
 
-  /// Error from the last action (for example "cannot cancel after in progress").
   AppError? get actionError => _actionError;
 
-  /// Set when the last automatic refresh failed (for example no connection).
+  /// Set when the last automatic refresh failed.
   AppError? get pollError => _pollError;
   bool get busy => _busy;
 
@@ -42,13 +39,11 @@ class TripTracker extends ChangeNotifier {
     });
   }
 
-  /// Loads the real status from the server.
   Future<void> refresh() async {
     if (_refreshing || _busy) return;
     _refreshing = true;
     try {
       final fresh = await _service.getTrip(_trip.id);
-      // Ignore an older answer that arrives late.
       if (fresh.version >= _trip.version) {
         _trip = fresh;
       }
@@ -61,8 +56,6 @@ class TripTracker extends ChangeNotifier {
     }
   }
 
-  /// Passenger cancels. Allowed only before the driver starts the trip; the
-  /// server enforces that and returns the real trip if it refuses.
   Future<void> cancel() async {
     if (_busy) return;
     _busy = true;

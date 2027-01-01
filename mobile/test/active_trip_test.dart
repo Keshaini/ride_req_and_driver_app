@@ -1,8 +1,3 @@
-// Unit tests for step 6: restoring the active trip and loading history from the server.
-//
-// IMPORTANT: the imports use the package name `ride_app`.
-// If your pubspec.yaml has a different `name:`, change `ride_app` to that name.
-
 import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';

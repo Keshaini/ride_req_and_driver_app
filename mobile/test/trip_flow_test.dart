@@ -50,7 +50,7 @@ void main() {
         headers: jsonHeaders,
       );
     });
-    // The passenger's screen is out of date: it still shows ASSIGNED.
+  
     final tracker =
         TripTracker(serviceFor(client), Trip.fromJson(tripJson()));
 

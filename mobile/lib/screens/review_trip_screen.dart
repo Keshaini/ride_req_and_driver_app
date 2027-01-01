@@ -7,8 +7,7 @@ import '../state/booking_state.dart';
 import '../widgets/error_banner.dart';
 import 'trip_status_screen.dart';
 
-/// Shows every value before the passenger confirms, and handles the
-/// pending / unknown / failed states of the booking request.
+/// Shows every value before the passenger confirms and handles the pending/ unknown/ failed states of the booking request.
 class ReviewTripScreen extends StatelessWidget {
   const ReviewTripScreen({super.key, required this.draft});
 

@@ -6,8 +6,6 @@ import '../core/app_error.dart';
 import '../models/trip.dart';
 import '../services/trip_service.dart';
 
-/// A list of trips that refreshes itself. Used by the driver screen
-/// (assigned trips) and the demo dispatcher screen (all trips).
 class TripListState extends ChangeNotifier {
   TripListState(this._service, {this.scope});
 
@@ -27,7 +25,6 @@ class TripListState extends ChangeNotifier {
   bool get loaded => _loaded;
   AppError? get loadError => _loadError;
 
-  /// Message from the last rejected action, for example "This trip is not assigned to you."
   String? get notice => _notice;
   bool isBusy(String tripId) => _busy.contains(tripId);
 
@@ -56,8 +53,6 @@ class TripListState extends ChangeNotifier {
     }
   }
 
-  /// Runs one action on one trip (start, complete or assign).
-  /// If the server refuses, the message is shown and the real state is loaded again.
   Future<void> runAction(Trip trip, Future<Trip> Function() action) async {
     if (_busy.contains(trip.id)) return; // ignore repeated taps
     _busy.add(trip.id);
@@ -73,7 +68,7 @@ class TripListState extends ChangeNotifier {
       _busy.remove(trip.id);
       _notify();
     }
-    await load(); // always show the actual status after an action
+    await load(); 
   }
 
   void _replace(Trip updated) {

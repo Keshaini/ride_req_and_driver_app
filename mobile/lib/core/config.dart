@@ -1,8 +1,3 @@
-/// App-wide settings.
-///
-/// The Android emulator reaches the computer's localhost at 10.0.2.2.
-/// For a real phone with `adb reverse tcp:3000 tcp:3000`, run:
-///   flutter run --dart-define=API_BASE_URL=http://localhost:3000
 class AppConfig {
   static const String baseUrl = String.fromEnvironment(
     'API_BASE_URL',

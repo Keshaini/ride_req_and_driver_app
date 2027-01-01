@@ -12,14 +12,6 @@ class StoredSession {
   final AppUser user;
 }
 
-/// Small on-device storage (shared_preferences).
-///
-/// Stores only two things:
-///  1. the signed-in session, so the app opens signed in after a restart;
-///  2. the pending booking request, so a retry after a lost response reuses
-///     the same request ID.
-/// Trips themselves are NOT cached here. After a restart the app asks the
-/// server, which is the source of truth.
 class LocalStore {
   LocalStore(this._prefs);
 

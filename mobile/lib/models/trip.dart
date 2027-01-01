@@ -33,7 +33,6 @@ class Trip {
   final double fareEstimate;
   final TripStatus status;
 
-  /// For example "No driver is available right now."
   final String? dispatchNote;
 
   /// Increases on every change. Sent back as expectedVersion to detect stale screens.

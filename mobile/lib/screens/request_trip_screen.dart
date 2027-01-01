@@ -18,8 +18,7 @@ import 'history_screen.dart';
 import 'review_trip_screen.dart';
 import 'trip_status_screen.dart';
 
-/// Passenger home: shows the active trip (loaded from the server, so it is
-/// restored after an app restart) and the form to request a new trip.
+/// Passenger home: shows the active trip (loaded from server, so it is restored after an app restart) and the form to request a new trip.
 class RequestTripScreen extends StatefulWidget {
   const RequestTripScreen({super.key});
 
