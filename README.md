@@ -4,6 +4,12 @@ A Flutter mobile prototype with passenger, driver and mock dispatcher views, bac
 
 All data is fictional. There are no real payments, no GPS and no real customer information.
 
+## Demonstration video
+
+Screen recording of the app on a real Android phone, including the lost-response failure scenario
+
+Link : "https://drive.google.com/file/d/1ZsfbzzTd_ANk42EYgsKtnxkwBnMzgO48/view?usp=sharing"
+
 ## What it does
 
 - **Passenger:** Signs in, enters pickup and drop-off labels and a simulated distance, they see a fare estimate, reviews every value and then confirms
@@ -128,12 +134,6 @@ The results for every acceptance criterion are in [docs/test-evidence.md] - (doc
 - Mock API contract
 - Test evidence
 - Demo script
-
-## Demonstration video
-
-Screen recording of the app on a real Android phone, including the lost-response failure scenario
-
-Link : "https://drive.google.com/file/d/1ZsfbzzTd_ANk42EYgsKtnxkwBnMzgO48/view?usp=sharing"
 
 ## Assumptions
 

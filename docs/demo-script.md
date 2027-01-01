@@ -1,6 +1,6 @@
 # Demo script (3 to 5 minutes)
 
-Record the phone (or emulator) and the computer screen together. Speak slowly and say what you are doing.
+Record the phone (or emulator). 
 
 ## Before recording
 
@@ -11,7 +11,7 @@ Record the phone (or emulator) and the computer screen together. Speak slowly an
 
 ## Part 1. Successful flow (about 1 minute)
 
-1. Sign in as `passenger1`.
+1. Sign in as passenger1.
 2. Enter pickup "Fort Station", drop-off "Galle Face Green", distance 5 km. Point out the fare estimate of 200.
 3. Show the review screen and confirm. Show the trip reference and the "Requested" status.
 4. In PowerShell, assign the trip as the dispatcher. The app changes to "Assigned" by itself and shows the driver.
@@ -33,14 +33,14 @@ Record the phone (or emulator) and the computer screen together. Speak slowly an
 ## Part 4. Driver mode and no driver available (about 1 minute)
 
 1. Set driver1 unavailable and assign a new trip. Show the "No driver is available" message on the passenger screen.
-2. Make driver1 available again and assign. Sign in as `driver1` in the app, start and complete the trip.
+2. Make driver1 available again and assign. Sign in as driver1 in the app, start and complete the trip.
 
 ## Part 5. Restart (about 30 seconds)
 
-1. As `passenger1` with an assigned trip, close the app completely and open it again.
+1. As passenger1 with an assigned trip, close the app completely and open it again.
 2. Show that it signs in, opens the trip screen and shows the real status from the server.
 3. Open the history screen to show completed and cancelled trips.
 
 ## Finish
 
-Say which device you tested on and mention any known limitation.
+Tested on Redmi 25062RN2DA, a real phone, Android 15 (API 35)

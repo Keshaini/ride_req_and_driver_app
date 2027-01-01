@@ -123,11 +123,41 @@
       "dropoffLabel": "Kollupitiya",
       "distanceKm": 5,
       "fareEstimate": 200,
-      "status": "ASSIGNED",
+      "status": "IN_PROGRESS",
       "dispatchNote": null,
-      "version": 3,
+      "version": 4,
       "createdAt": "2027-01-01T08:33:59.654Z",
-      "updatedAt": "2027-01-01T08:35:44.258Z"
+      "updatedAt": "2027-01-01T12:58:21.303Z"
+    },
+    {
+      "id": "4becc615-ed63-4c68-b398-d96ddba1be03",
+      "reference": "TRP-0007",
+      "clientRequestId": "caa69e6a-549e-40bc-ade2-d61af6a923c5",
+      "passengerId": "u_p1",
+      "pickupLabel": "Malabe",
+      "dropoffLabel": "Colombo",
+      "distanceKm": 25,
+      "fareEstimate": 600,
+      "status": "REQUESTED",
+      "dispatchNote": "No driver is available right now. Please wait or try again.",
+      "version": 2,
+      "createdAt": "2027-01-01T12:55:17.170Z",
+      "updatedAt": "2027-01-01T13:01:11.967Z"
+    },
+    {
+      "id": "88b1fd65-d2e3-4eab-9756-eb48d79957b5",
+      "reference": "TRP-0008",
+      "clientRequestId": "b8fac545-7886-4e9b-99d0-a45f5bca26ac",
+      "passengerId": "u_p1",
+      "pickupLabel": "Malabe",
+      "dropoffLabel": "Colombo",
+      "distanceKm": 25,
+      "fareEstimate": 600,
+      "status": "REQUESTED",
+      "dispatchNote": "No driver is available right now. Please wait or try again.",
+      "version": 2,
+      "createdAt": "2027-01-01T12:57:43.451Z",
+      "updatedAt": "2027-01-01T13:01:14.219Z"
     }
   ],
   "assignments": [
@@ -372,6 +402,56 @@
       "actorRole": "dispatcher",
       "note": "Assigned to Driver Ruwan",
       "at": "2027-01-01T08:35:44.258Z"
+    },
+    {
+      "id": "ca6555b4-47c2-4216-b3ce-dd135ae5f57e",
+      "tripId": "4becc615-ed63-4c68-b398-d96ddba1be03",
+      "fromStatus": null,
+      "toStatus": "REQUESTED",
+      "actorId": "u_p1",
+      "actorRole": "passenger",
+      "note": "Trip requested",
+      "at": "2027-01-01T12:55:17.170Z"
+    },
+    {
+      "id": "4f382198-8636-46d2-ae9f-c3bf12297bde",
+      "tripId": "88b1fd65-d2e3-4eab-9756-eb48d79957b5",
+      "fromStatus": null,
+      "toStatus": "REQUESTED",
+      "actorId": "u_p1",
+      "actorRole": "passenger",
+      "note": "Trip requested",
+      "at": "2027-01-01T12:57:43.451Z"
+    },
+    {
+      "id": "797de814-6cfe-48a7-853d-6537a986a0af",
+      "tripId": "fbbf1250-b397-4adb-8843-c75d48bd629b",
+      "fromStatus": "ASSIGNED",
+      "toStatus": "IN_PROGRESS",
+      "actorId": "u_d1",
+      "actorRole": "driver",
+      "note": null,
+      "at": "2027-01-01T12:58:21.303Z"
+    },
+    {
+      "id": "1657d0e8-52e6-4204-bab5-3be2bf10915e",
+      "tripId": "4becc615-ed63-4c68-b398-d96ddba1be03",
+      "fromStatus": "REQUESTED",
+      "toStatus": "REQUESTED",
+      "actorId": "u_disp",
+      "actorRole": "dispatcher",
+      "note": "No driver available",
+      "at": "2027-01-01T13:01:11.968Z"
+    },
+    {
+      "id": "6a996361-6a99-4d2f-b2fc-ceab5e4e0763",
+      "tripId": "88b1fd65-d2e3-4eab-9756-eb48d79957b5",
+      "fromStatus": "REQUESTED",
+      "toStatus": "REQUESTED",
+      "actorId": "u_disp",
+      "actorRole": "dispatcher",
+      "note": "No driver available",
+      "at": "2027-01-01T13:01:14.219Z"
     }
   ],
   "requestIndex": {
@@ -380,10 +460,12 @@
     "u_p1:fd2f61a9-020d-491d-aa61-12750bf83dc3": "4db59d68-a802-4555-bc77-f83bc43fc63d",
     "u_p1:6f2ec452-ab68-4e5d-a67b-5ec9ff60a140": "194ed1a4-b652-40a9-b69b-a7739e64391b",
     "u_p1:b1a57cdc-04e6-4d12-b1eb-7c838f371910": "559b6361-b23c-4ed9-aee8-aa107440ea81",
-    "u_p2:abaea642-626c-467e-b893-7bdcac2e7132": "fbbf1250-b397-4adb-8843-c75d48bd629b"
+    "u_p2:abaea642-626c-467e-b893-7bdcac2e7132": "fbbf1250-b397-4adb-8843-c75d48bd629b",
+    "u_p1:caa69e6a-549e-40bc-ade2-d61af6a923c5": "4becc615-ed63-4c68-b398-d96ddba1be03",
+    "u_p1:b8fac545-7886-4e9b-99d0-a45f5bca26ac": "88b1fd65-d2e3-4eab-9756-eb48d79957b5"
   },
   "counters": {
-    "trip": 6
+    "trip": 8
   },
   "faults": {
     "timeoutAfterCommit": 0,
